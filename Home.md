@@ -1,4 +1,4 @@
-###  Welcome to the Hermes Wiki!
+###  Welcome to the Hermes wiki!
 
 # Team
 
