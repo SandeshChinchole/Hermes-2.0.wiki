@@ -25,7 +25,7 @@ The Hermes system uses a multi platform desktop application, an Android applicat
 
 Identifying store items with a barcode scanner, completing retail transactions and generating bills are the three main tasks performed by the system. The system can be configured to either run as a centralized system or as a distributed system. 
 
-The Hermes system also managed to demonstrate the important characteristics of high efficiency, platform independence and being user- friendly.
+The Hermes system also managed to demonstrate the important characteristics of high efficiency, platform independence and being user-friendly.
 
 # Poster
 ![](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
